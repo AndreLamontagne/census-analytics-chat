@@ -1,0 +1,21 @@
+
+>>> query_census({"topic": "both", "metric": "median_household_income_usd", "group_by": "country", "agg": "median"})
+{"dataset_id": "q_babe838b", "topic": "both", "metric": "median_household_income_usd", "unit": "USD", "group_by": "country", "agg": "median", "rows": [{"group": "USA", "country": "USA", "value": 58366.0, "n": 597}, {"group": "Canada", "country": "Canada", "value": 50862.0, "n": 289}], "n_rows_used": 886, "allowed_charts": ["bar", "box", "histogram"], "source": [{"topic": "census.canada", "offsets": [0, 583], "source": "kafka"}, {"topic": "census.usa", "offsets": [0, 599], "source": "kafka"}]}
+
+>>> plot_chart({"dataset_id": "q_babe838b", "chart_type": "histogram"})
+{"chart_path": "C:\\Users\\andre\\OneDrive\\Desktop\\FinalProjectDBAndre\\census_final_project\\charts\\q_babe838b_histogram.png", "data_path": "C:\\Users\\andre\\OneDrive\\Desktop\\FinalProjectDBAndre\\census_final_project\\charts\\q_babe838b_histogram.csv", "chart_type": "histogram", "dataset_id": "q_babe838b", "n_points": 886}
+
+>>> run_kmeans({"topic": "both", "features": ["median_household_income_usd", "pct_bachelor_or_higher"], "k": "auto"})
+{"dataset_id": "km_3af56fa6", "kind": "kmeans", "topic": "both", "k": 4, "k_mode": "auto", "features": ["median_household_income_usd", "pct_bachelor_or_higher"], "cluster_sizes": {"1": 183, "2": 288, "3": 284, "4": 131}, "cluster_sizes_by_country": {"1": {"Canada": 75, "USA": 108}, "2": {"Canada": 109, "USA": 179}, "3": {"Canada": 74, "USA": 210}, "4": {"Canada": 31, "USA": 100}}, "centroids": [{"cluster": 1, "median_household_income_usd": 41564.0, "pct_bachelor_or_higher": 10.62}, {"cluster": 2, "median_household_income_usd": 49830.5, "pct_bachelor_or_higher": 19.56}, {"cluster": 3, "median_household_income_usd": 63027.5, "pct_bachelor_or_higher": 24.5}, {"cluster": 4, "median_household_income_usd": 75415.9, "pct_bachelor_or_higher": 33.89}], "inertia": 439.008, "inertia_by_k": {"2": 805.79, "3": 557.07, "4": 439.01, "5": 362.77, "6": 305.28, "7": 266.87, "8": 237.17}, "n_rows_used": 886, "n_dropped_missing": 6, "allowed_charts": ["bar", "box", "histogram", "scatter", "heatmap"], "source": [{"topic": "census.canada", "offsets": [0, 583], "source": "kafka"}, {"topic": "census.usa", "offsets": [0, 599], "source": "kafka"}]}
+
+>>> plot_chart({"dataset_id": "km_3af56fa6", "chart_type": "heatmap"})
+{"chart_path": "C:\\Users\\andre\\OneDrive\\Desktop\\FinalProjectDBAndre\\census_final_project\\charts\\km_3af56fa6_heatmap.png", "data_path": "C:\\Users\\andre\\OneDrive\\Desktop\\FinalProjectDBAndre\\census_final_project\\charts\\km_3af56fa6_heatmap.csv", "chart_type": "heatmap", "dataset_id": "km_3af56fa6", "n_points": 8}
+
+>>> run_linear_regression({"topic": "usa", "target": "median_household_income_usd", "features": ["pct_bachelor_or_higher", "unemployment_rate"]})
+{"dataset_id": "lr_c9ffcb2a", "kind": "linreg", "topic": "usa", "target": "median_household_income_usd", "features": ["pct_bachelor_or_higher", "unemployment_rate"], "intercept": 48235.5, "coefficients": {"pct_bachelor_or_higher": 967.1291, "unemployment_rate": -1512.6}, "equation": "median_household_income_usd = 48,235.53 + 967.1*pct_bachelor_or_higher - 1,513*unemployment_rate", "r2_train": 0.5039, "r2_test": 0.472, "rmse_test": 10770.3, "target_unit": "USD", "n_train": 475, "n_test": 119, "n_dropped_missing": 6, "allowed_charts": ["bar", "box", "histogram", "scatter", "heatmap"], "source": {"topic": "census.usa", "offsets": [0, 599], "source": "kafka"}}
+
+>>> plot_chart({"dataset_id": "lr_c9ffcb2a", "chart_type": "heatmap"})
+{"chart_path": "C:\\Users\\andre\\OneDrive\\Desktop\\FinalProjectDBAndre\\census_final_project\\charts\\lr_c9ffcb2a_heatmap.png", "data_path": "C:\\Users\\andre\\OneDrive\\Desktop\\FinalProjectDBAndre\\census_final_project\\charts\\lr_c9ffcb2a_heatmap.csv", "chart_type": "heatmap", "dataset_id": "lr_c9ffcb2a", "n_points": 9}
+
+>>> plot_chart({"dataset_id": "lr_c9ffcb2a", "chart_type": "histogram"})
+{"chart_path": "C:\\Users\\andre\\OneDrive\\Desktop\\FinalProjectDBAndre\\census_final_project\\charts\\lr_c9ffcb2a_histogram.png", "data_path": "C:\\Users\\andre\\OneDrive\\Desktop\\FinalProjectDBAndre\\census_final_project\\charts\\lr_c9ffcb2a_histogram.csv", "chart_type": "histogram", "dataset_id": "lr_c9ffcb2a", "n_points": 119}

@@ -1,0 +1,58 @@
+﻿=== canada_census_2021.csv  (topic census.canada)
+columns : OK, 15 columns in schema order
+rows    : 292  OK
+duplicate area_code: 0 
+country values: ['Canada']
+missing values per column:
+   country                        0
+   region                         0
+   area_code                      0
+   area_name                      0
+   population                     0
+   land_area_km2                  0
+   pop_density                    0
+   median_age                     0
+   pct_age_65_plus                0
+   median_household_income        3
+   median_household_income_usd    3
+   pct_bachelor_or_higher         0
+   unemployment_rate              3
+   avg_household_size             0
+   pct_foreign_born               0
+percent outside 0-100 in pct_age_65_plus         : 0
+percent outside 0-100 in pct_bachelor_or_higher  : 0
+percent outside 0-100 in unemployment_rate       : 0
+percent outside 0-100 in pct_foreign_born        : 0
+negative numeric values: 0
+result  : OK - no errors
+
+=== usa_census_2021.csv  (topic census.usa)
+columns : OK, 15 columns in schema order
+rows    : 600  OK
+duplicate area_code: 0 
+FIPS codes not 5 digits: 0
+country values: ['USA']
+missing values per column:
+   country                        0
+   region                         0
+   area_code                      0
+   area_name                      0
+   population                     0
+   land_area_km2                  0
+   pop_density                    0
+   median_age                     0
+   pct_age_65_plus                0
+   median_household_income        3
+   median_household_income_usd    3
+   pct_bachelor_or_higher         0
+   unemployment_rate              3
+   avg_household_size             0
+   pct_foreign_born               0
+percent outside 0-100 in pct_age_65_plus         : 0
+percent outside 0-100 in pct_bachelor_or_higher  : 0
+percent outside 0-100 in unemployment_rate       : 0
+percent outside 0-100 in pct_foreign_born        : 0
+negative numeric values: 0
+result  : OK - no errors
+
+ALL FILES OK

@@ -1,0 +1,24 @@
+﻿### create topics
+WARNING: Due to limitations in metric names, topics with a period ('.') or underscore ('_') could collide. To avoid issues it is best to use either, but not both.
+Created topic census.canada.
+WARNING: Due to limitations in metric names, topics with a period ('.') or underscore ('_') could collide. To avoid issues it is best to use either, but not both.
+Created topic census.usa.
+### describe
+Topic: census.canada	TopicId: LaZrLHYBQS-FMdov9BIZ4A	PartitionCount: 1	ReplicationFactor: 1	Configs: segment.bytes=1073741824
+	Topic: census.canada	Partition: 0	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+Topic: census.usa	TopicId: x6qZuIB6Sq26E09HSFD7vQ	PartitionCount: 1	ReplicationFactor: 1	Configs: segment.bytes=1073741824
+	Topic: census.usa	Partition: 0	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+### produce
+sent 292 messages to census.canada (failed 0) from canada_census_2021.csv: offsets 0..291
+sent 600 messages to census.usa (failed 0) from usa_census_2021.csv: offsets 0..599
+### get-offsets
+census.canada:0:292
+census.usa:0:600
+### first 3 messages of census.canada
+Offset:0	1001	{"schema_version": 1, "source_file": "canada_census_2021.csv", "country": "Canada", "region": "Newfoundland and Labrador", "area_code": "1001", "area_name": "Synthetic area 1001", "population": 5561, "land_area_km2": 485.8, "pop_density": 11.45, "median_age": 37.3, "pct_age_65_plus": 15.1, "median_household_income": 60661.0, "median_household_income_usd": 45218.0, "pct_bachelor_or_higher": 27.9, "unemployment_rate": 7.0, "avg_household_size": 2.43, "pct_foreign_born": 6.4}
+Offset:1	1003	{"schema_version": 1, "source_file": "canada_census_2021.csv", "country": "Canada", "region": "Newfoundland and Labrador", "area_code": "1003", "area_name": "Synthetic area 1003", "population": 33961, "land_area_km2": 1783.5, "pop_density": 19.04, "median_age": 37.2, "pct_age_65_plus": 15.6, "median_household_income": 88444.0, "median_household_income_usd": 65929.0, "pct_bachelor_or_higher": 32.7, "unemployment_rate": 4.5, "avg_household_size": 2.56, "pct_foreign_born": 13.1}
+Offset:2	1005	{"schema_version": 1, "source_file": "canada_census_2021.csv", "country": "Canada", "region": "Newfoundland and Labrador", "area_code": "1005", "area_name": "Synthetic area 1005", "population": 7504, "land_area_km2": 1080.8, "pop_density": 6.94, "median_age": 41.4, "pct_age_65_plus": 19.8, "median_household_income": 65870.0, "median_household_income_usd": 49101.0, "pct_bachelor_or_higher": 20.1, "unemployment_rate": 8.5, "avg_household_size": 2.53, "pct_foreign_born": 8.6}
+### first 3 messages of census.usa
+Offset:0	01001	{"schema_version": 1, "source_file": "usa_census_2021.csv", "country": "USA", "region": "Alabama", "area_code": "01001", "area_name": "Synthetic area 01001", "population": 13330, "land_area_km2": 2859.4, "pop_density": 4.66, "median_age": 44.3, "pct_age_65_plus": 21.1, "median_household_income": 37082.0, "median_household_income_usd": 37082.0, "pct_bachelor_or_higher": 20.1, "unemployment_rate": 8.8, "avg_household_size": 2.3, "pct_foreign_born": 14.4}
+Offset:1	01003	{"schema_version": 1, "source_file": "usa_census_2021.csv", "country": "USA", "region": "Alabama", "area_code": "01003", "area_name": "Synthetic area 01003", "population": 9945, "land_area_km2": 684.9, "pop_density": 14.52, "median_age": 39.7, "pct_age_65_plus": 15.4, "median_household_income": 57501.0, "median_household_income_usd": 57501.0, "pct_bachelor_or_higher": 27.2, "unemployment_rate": 8.3, "avg_household_size": 2.34, "pct_foreign_born": 12.2}
+Offset:2	01005	{"schema_version": 1, "source_file": "usa_census_2021.csv", "country": "USA", "region": "Alabama", "area_code": "01005", "area_name": "Synthetic area 01005", "population": 4490, "land_area_km2": 219.4, "pop_density": 20.47, "median_age": 39.0, "pct_age_65_plus": 18.7, "median_household_income": 52836.0, "median_household_income_usd": 52836.0, "pct_bachelor_or_higher": 34.2, "unemployment_rate": 7.1, "avg_household_size": 2.37, "pct_foreign_born": 9.0}

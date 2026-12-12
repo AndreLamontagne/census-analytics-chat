@@ -1,0 +1,18 @@
+﻿[PASS] linreg canada median_household_income_usd ~ ['pct_bachelor_or_higher', 'unemployment_rate']
+        mine:    R2 train 0.6243  R2 test 0.6838  RMSE test 6688.7  intercept 43326.32  coefs [762.532, -947.45]
+        sklearn: R2 train 0.6243  R2 test 0.6838  intercept 43326.32  coefs [762.532, -947.45]
+[PASS] linreg usa    median_household_income_usd ~ ['pct_bachelor_or_higher', 'unemployment_rate']
+        mine:    R2 train 0.5039  R2 test 0.4720  RMSE test 10770.3  intercept 48235.53  coefs [967.129, -1512.629]
+        sklearn: R2 train 0.5039  R2 test 0.4720  intercept 48235.53  coefs [967.129, -1512.629]
+[PASS] linreg both   median_household_income_usd ~ ['pct_bachelor_or_higher']
+        mine:    R2 train 0.4534  R2 test 0.5602  RMSE test 8683.3  intercept 33417.55  coefs [1064.14]
+        sklearn: R2 train 0.4534  R2 test 0.5602  intercept 33417.55  coefs [1064.14]
+[PASS] kmeans canada k=3 ['median_age', 'pop_density']
+        mine inertia 188.3759   sklearn inertia 188.3696   difference 0.003%
+[PASS] kmeans usa    k=4 ['median_household_income_usd', 'pct_bachelor_or_higher']
+        mine inertia 302.0560   sklearn inertia 302.0269   difference 0.010%
+[PASS] kmeans both   k=4 ['median_age', 'pct_foreign_born', 'pct_age_65_plus']
+        mine inertia 844.2573   sklearn inertia 844.2521   difference 0.001%
+elbow usa income+education: {2: 563.4, 3: 379.8, 4: 302.1, 5: 248.1, 6: 210.3, 7: 181.4, 8: 160.1} -> picked k = 4
+
+6/6 comparisons PASS

@@ -1,0 +1,14 @@
+/trace on
+Compare the median age of Canadian provinces and US states
+now as a box plot
+Show how household income is distributed in the USA with a histogram
+Does education explain household income in both countries? Show the regression line
+Predict household income from education and unemployment in both countries and draw the regression line
+/topic canada
+Cluster the census divisions into 3 groups by age and density
+Show the centroids of those clusters as a heatmap
+What does pct_foreign_born mean?
+/topics
+/charts
+/data
+/exit

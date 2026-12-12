@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Logs and run noise
+*.log
+evidence/*_stderr.txt
+
+# Generated charts (recreated by the agent at each run; a few are kept in docs/images)
+charts/
+census_agent_ft/charts/
+census_agent_ft/checkpoints/
+
+# Submission bundle (zip/html rebuilt by tools/build_report.py; the PDF is in docs/)
+submission/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

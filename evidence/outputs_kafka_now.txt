@@ -1,0 +1,9 @@
+### now (after the K3 second producer run), 2026-12-07 09:58
+### describe
+Topic: census.canada	TopicId: LaZrLHYBQS-FMdov9BIZ4A	PartitionCount: 1	ReplicationFactor: 1	Configs: segment.bytes=1073741824
+	Topic: census.canada	Partition: 0	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+Topic: census.usa	TopicId: x6qZuIB6Sq26E09HSFD7vQ	PartitionCount: 1	ReplicationFactor: 1	Configs: segment.bytes=1073741824
+	Topic: census.usa	Partition: 0	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+### kafka-get-offsets
+census.canada:0:584
+census.usa:0:600

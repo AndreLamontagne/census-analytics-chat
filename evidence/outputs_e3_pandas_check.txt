@@ -1,0 +1,28 @@
+﻿chart CSV (charts/q_5c6ee3f4_bar.csv):
+        group country     value  n
+        Yukon  Canada 45.500000  1
+     Illinois     USA 44.875000  4
+West Virginia     USA 44.500000  2
+      Nunavut  Canada 44.300000  3
+   California     USA 44.200000  8
+     Arkansas     USA 43.766667 12
+       Nevada     USA 43.714286  7
+   New Jersey     USA 43.420000  5
+        Maine     USA 43.300000 12
+       Oregon     USA 43.011111  9
+
+pandas: both.groupby(['region', 'country'])['median_age'].agg(['mean', 'size']), largest 10:
+       region country    mean  size
+        Yukon  Canada 45.5000     1
+     Illinois     USA 44.8750     4
+West Virginia     USA 44.5000     2
+      Nunavut  Canada 44.3000     3
+   California     USA 44.2000     8
+     Arkansas     USA 43.7667    12
+       Nevada     USA 43.7143     7
+   New Jersey     USA 43.4200     5
+        Maine     USA 43.3000    12
+       Oregon     USA 43.0111     9
+
+same 10 groups: True; largest |difference| 0.000000; same n per group: True
+MATCH

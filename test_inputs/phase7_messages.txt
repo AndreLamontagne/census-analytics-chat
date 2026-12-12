@@ -1,0 +1,31 @@
+/trace on
+which provinces in canada have the oldest population on average?
+/reset
+compare unemployment between the US and Canada
+/reset
+top 10 states with the most people born in another country
+/reset
+how does the average household size look across canadian provinces, box plot please
+/reset
+is income higher where more people have a degree in canada?
+/reset
+can density predict how many immigrants live in a US county?
+/reset
+what's the effect of age on household size in both countries
+/reset
+explain unemployment using education and income for american counties
+/reset
+split US counties into 5 groups using income and unemployment
+/reset
+find clusters of canadian divisions by seniors share and household size, you pick k
+/reset
+group all areas from both countries by age, density and immigrants into 4 clusters
+/reset
+are there different types of US counties based on education and income? show me
+/reset
+compare the average income by region
+/reset
+show me median age by state as a scatter plot
+/reset
+compare the GDP per capita of Canadian provinces
+/exit

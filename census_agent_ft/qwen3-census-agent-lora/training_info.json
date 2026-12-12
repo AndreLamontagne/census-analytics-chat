@@ -1,0 +1,39 @@
+{
+  "method": "tool-use LoRA (agent)",
+  "base_model": "Qwen/Qwen3-0.6B",
+  "knowledge_model": "C:\\Users\\andre\\OneDrive\\Desktop\\Assignment 09\\Assignment09_Solution\\champlain_ft\\qwen3-champlain-lora",
+  "knowledge_model_kind": "lora",
+  "agent_system_prompt": "You are a census analytics assistant for two Kafka topics: census.canada (Canadian census divisions) and census.usa (US counties), and you can use tools. To compare regions or countries (compare, average, top, which region), call query_census. To predict or explain one column from others (predict, explain, relationship, depends on, effect of), call run_linear_regression. To group similar areas (group, cluster, segment, similar, types of regions), call run_kmeans. Then call plot_chart with the dataset_id it returned and a chart_type from its allowed_charts; if plot_chart refuses a chart, choose one from allowed_charts. Use topic \"canada\" for Canada or provinces, \"usa\" for the US, states or counties, and \"both\" to compare the two countries. To list the topics, call list_topics. Answer questions about what a column means directly, without tools. When the tools are done, reply briefly with the key numbers.",
+  "system_prompt": "You are a helpful assistant that answers questions about Champlain College Saint-Lambert, an English-language CEGEP in Saint-Lambert, Quebec, using knowledge from the English Wikipedia article on Champlain College Saint-Lambert. Answer factually and concisely. If the article does not contain the answer, say that you do not know.",
+  "enable_thinking": false,
+  "tools": [
+    "list_topics",
+    "query_census",
+    "run_linear_regression",
+    "run_kmeans",
+    "plot_chart"
+  ],
+  "trajectories": 64,
+  "epochs": 2,
+  "learning_rate": 0.0002,
+  "eval_success_before": 1,
+  "eval_success_after": 10,
+  "eval_tasks": 12,
+  "knowledge_file": "census_schema.md",
+  "server": "census_mcp_server.py",
+  "conversation_kinds": {
+    "compare": 13,
+    "regression": 12,
+    "cluster": 12,
+    "followup": 10,
+    "direct": 7,
+    "recovery": 6,
+    "list": 4
+  },
+  "training_examples": 178,
+  "validation_examples": 18,
+  "training_minutes": 719.8,
+  "val_loss_before": 0.7195,
+  "val_loss_after": 0.0384,
+  "trained_at": "2026-12-07T14:48:45+00:00"
+}

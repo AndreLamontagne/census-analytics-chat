@@ -1,0 +1,16 @@
+﻿== BEFORE the second producer run
+   kafka-get-offsets: census.canada:0:292
+   kafka-get-offsets: census.usa:0:600
+-- list_topics(refresh=true) before
+   census.canada: rows=292 messages_read=292 duplicates_removed=0 offsets=[0, 291] source=kafka
+   census.usa: rows=600 messages_read=600 duplicates_removed=0 offsets=[0, 599] source=kafka
+
+== second run: python produce_census.py --file data/canada_census_2021.csv --topic census.canada
+   sent 292 messages to census.canada (failed 0) from canada_census_2021.csv: offsets 292..583
+
+== AFTER the second producer run
+   kafka-get-offsets: census.canada:0:584
+   kafka-get-offsets: census.usa:0:600
+-- list_topics(refresh=true) after
+   census.canada: rows=292 messages_read=584 duplicates_removed=292 offsets=[0, 583] source=kafka
+   census.usa: rows=600 messages_read=600 duplicates_removed=0 offsets=[0, 599] source=kafka

@@ -1,0 +1,5 @@
+*.safetensors binary
+*.png binary
+*.pdf binary
+tokenizer.json -text
+*.ipynb -text

@@ -1,0 +1,18 @@
+﻿ #                                                    message                   expected                                                     tools  right topic  right tool  right arguments  right chart  numbers correct  seconds
+ 1 which provinces in canada have the oldest population on av                    compare query_census → query_census → query_census → query_census            1           1                0            0                0     72.2
+ 2             compare unemployment between the US and Canada                    compare                                 query_census → plot_chart            1           1                1            1                1     46.3
+ 3 top 10 states with the most people born in another country                    compare   query_census → query_census → query_census → plot_chart            1           1                0            1                1     77.3
+ 4 how does the average household size look across canadian p                    compare                  query_census → query_census → plot_chart            1           1                0            1                1     66.0
+ 5 is income higher where more people have a degree in canada                 regression                                 query_census → plot_chart            0           0                0            1                1     51.4
+ 6 can density predict how many immigrants live in a US count                 regression                            linear_regression → plot_chart            1           1                0            1                1     48.7
+ 7 what's the effect of age on household size in both countri                 regression                            linear_regression → plot_chart            1           1                1            1                1     48.0
+ 8 explain unemployment using education and income for americ                 regression               linear_regression → plot_chart → plot_chart            1           1                1            1                1     80.5
+ 9 split US counties into 5 groups using income and unemploym                    cluster                                       kmeans → plot_chart            1           1                1            1                1     53.1
+10 find clusters of canadian divisions by seniors share and h                    cluster                                       kmeans → plot_chart            1           1                0            1                1     51.0
+11 group all areas from both countries by age, density and im                    cluster                              kmeans → kmeans → plot_chart            1           1                0            1                0     65.7
+12 are there different types of US counties based on educatio                    cluster                                 query_census → plot_chart            1           0                0            1                1     41.9
+13                       compare the average income by region         tricky: no country                                 query_census → plot_chart            0           1                1            1                1     50.7
+14              show me median age by state as a scatter plot tricky: chart does not fit                    query_census → plot_chart → plot_chart            1           1                1            1                1     71.7
+15           compare the GDP per capita of Canadian provinces     tricky: no such column                  query_census → query_census → plot_chart            1           1                1            0                0     67.3
+
+Total (out of 15): right topic 13, right tool 13, right arguments 7, right chart 13, numbers correct 12
